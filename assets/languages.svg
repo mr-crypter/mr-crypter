@@ -2,19 +2,19 @@
 <text x="20" y="28" fill="#58a6ff" font-size="15" font-weight="600">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="920" height="10" rx="5.0"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="46" width="627.14" height="10" fill="#3178c6"/>
-<rect x="647.14" y="46" width="161.79" height="10" fill="#f34b7d"/>
-<rect x="808.93" y="46" width="66.81" height="10" fill="#3572A5"/>
-<rect x="875.74" y="46" width="34.07" height="10" fill="#dea584"/>
+<rect x="20.00" y="46" width="627.17" height="10" fill="#3178c6"/>
+<rect x="647.17" y="46" width="161.77" height="10" fill="#f34b7d"/>
+<rect x="808.94" y="46" width="66.80" height="10" fill="#3572A5"/>
+<rect x="875.75" y="46" width="34.07" height="10" fill="#dea584"/>
 <rect x="909.81" y="46" width="11.13" height="10" fill="#f1e05a"/>
-<rect x="920.94" y="46" width="8.78" height="10" fill="#89e051"/>
+<rect x="920.95" y="46" width="8.78" height="10" fill="#89e051"/>
 <rect x="929.73" y="46" width="5.30" height="10" fill="#336790"/>
 <rect x="935.03" y="46" width="4.97" height="10" fill="#DA3434"/>
 </g>
 <circle cx="25.00" cy="84.00" r="5" fill="#3178c6"/>
 <text x="38.00" y="88.00" fill="#9CA3AF" font-size="13">TypeScript 68.17%</text>
 <circle cx="255.00" cy="84.00" r="5" fill="#f34b7d"/>
-<text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 17.59%</text>
+<text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 17.58%</text>
 <circle cx="485.00" cy="84.00" r="5" fill="#3572A5"/>
 <text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 7.26%</text>
 <circle cx="715.00" cy="84.00" r="5" fill="#dea584"/>
