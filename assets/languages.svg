@@ -2,29 +2,29 @@
 <text x="20" y="28" fill="#58a6ff" font-size="15" font-weight="600">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="920" height="10" rx="5.0"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="46" width="626.78" height="10" fill="#3178c6"/>
-<rect x="646.78" y="46" width="161.09" height="10" fill="#f34b7d"/>
-<rect x="807.87" y="46" width="67.28" height="10" fill="#3572A5"/>
-<rect x="875.15" y="46" width="33.85" height="10" fill="#dea584"/>
-<rect x="909.00" y="46" width="11.06" height="10" fill="#f1e05a"/>
-<rect x="920.06" y="46" width="9.13" height="10" fill="#89e051"/>
-<rect x="929.18" y="46" width="5.87" height="10" fill="#336790"/>
-<rect x="935.06" y="46" width="4.94" height="10" fill="#DA3434"/>
+<rect x="20.00" y="46" width="630.98" height="10" fill="#3178c6"/>
+<rect x="650.98" y="46" width="158.75" height="10" fill="#f34b7d"/>
+<rect x="809.73" y="46" width="66.30" height="10" fill="#3572A5"/>
+<rect x="876.03" y="46" width="33.36" height="10" fill="#dea584"/>
+<rect x="909.39" y="46" width="10.90" height="10" fill="#f1e05a"/>
+<rect x="920.29" y="46" width="9.00" height="10" fill="#89e051"/>
+<rect x="929.29" y="46" width="5.84" height="10" fill="#336790"/>
+<rect x="935.13" y="46" width="4.87" height="10" fill="#DA3434"/>
 </g>
 <circle cx="25.00" cy="84.00" r="5" fill="#3178c6"/>
-<text x="38.00" y="88.00" fill="#9CA3AF" font-size="13">TypeScript 68.13%</text>
+<text x="38.00" y="88.00" fill="#9CA3AF" font-size="13">TypeScript 68.59%</text>
 <circle cx="255.00" cy="84.00" r="5" fill="#f34b7d"/>
-<text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 17.51%</text>
+<text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 17.26%</text>
 <circle cx="485.00" cy="84.00" r="5" fill="#3572A5"/>
-<text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 7.31%</text>
+<text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 7.21%</text>
 <circle cx="715.00" cy="84.00" r="5" fill="#dea584"/>
-<text x="728.00" y="88.00" fill="#9CA3AF" font-size="13">Rust 3.68%</text>
+<text x="728.00" y="88.00" fill="#9CA3AF" font-size="13">Rust 3.63%</text>
 <circle cx="25.00" cy="110.00" r="5" fill="#f1e05a"/>
-<text x="38.00" y="114.00" fill="#9CA3AF" font-size="13">JavaScript 1.20%</text>
+<text x="38.00" y="114.00" fill="#9CA3AF" font-size="13">JavaScript 1.18%</text>
 <circle cx="255.00" cy="110.00" r="5" fill="#89e051"/>
-<text x="268.00" y="114.00" fill="#9CA3AF" font-size="13">Shell 0.99%</text>
+<text x="268.00" y="114.00" fill="#9CA3AF" font-size="13">Shell 0.98%</text>
 <circle cx="485.00" cy="110.00" r="5" fill="#336790"/>
-<text x="498.00" y="114.00" fill="#9CA3AF" font-size="13">PLpgSQL 0.64%</text>
+<text x="498.00" y="114.00" fill="#9CA3AF" font-size="13">PLpgSQL 0.63%</text>
 <circle cx="715.00" cy="110.00" r="5" fill="#DA3434"/>
-<text x="728.00" y="114.00" fill="#9CA3AF" font-size="13">CMake 0.54%</text>
+<text x="728.00" y="114.00" fill="#9CA3AF" font-size="13">CMake 0.53%</text>
 </svg>
