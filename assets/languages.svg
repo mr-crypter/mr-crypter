@@ -2,10 +2,10 @@
 <text x="20" y="28" fill="#58a6ff" font-size="15" font-weight="600">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="920" height="10" rx="5.0"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="46" width="622.76" height="10" fill="#3178c6"/>
-<rect x="642.76" y="46" width="173.34" height="10" fill="#f34b7d"/>
-<rect x="816.10" y="46" width="63.90" height="10" fill="#3572A5"/>
-<rect x="879.99" y="46" width="31.40" height="10" fill="#dea584"/>
+<rect x="20.00" y="46" width="622.78" height="10" fill="#3178c6"/>
+<rect x="642.78" y="46" width="173.33" height="10" fill="#f34b7d"/>
+<rect x="816.10" y="46" width="63.89" height="10" fill="#3572A5"/>
+<rect x="880.00" y="46" width="31.40" height="10" fill="#dea584"/>
 <rect x="911.40" y="46" width="10.26" height="10" fill="#f1e05a"/>
 <rect x="921.66" y="46" width="8.13" height="10" fill="#89e051"/>
 <rect x="929.79" y="46" width="5.50" height="10" fill="#336790"/>
@@ -16,7 +16,7 @@
 <circle cx="255.00" cy="84.00" r="5" fill="#f34b7d"/>
 <text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 18.84%</text>
 <circle cx="485.00" cy="84.00" r="5" fill="#3572A5"/>
-<text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 6.95%</text>
+<text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 6.94%</text>
 <circle cx="715.00" cy="84.00" r="5" fill="#dea584"/>
 <text x="728.00" y="88.00" fill="#9CA3AF" font-size="13">Rust 3.41%</text>
 <circle cx="25.00" cy="110.00" r="5" fill="#f1e05a"/>
