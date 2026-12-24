@@ -2,21 +2,21 @@
 <text x="20" y="28" fill="#58a6ff" font-size="15" font-weight="600">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="920" height="10" rx="5.0"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="20.00" y="46" width="626.19" height="10" fill="#3178c6"/>
-<rect x="646.19" y="46" width="171.34" height="10" fill="#f34b7d"/>
-<rect x="817.53" y="46" width="63.16" height="10" fill="#3572A5"/>
-<rect x="880.69" y="46" width="31.04" height="10" fill="#dea584"/>
-<rect x="911.73" y="46" width="10.14" height="10" fill="#f1e05a"/>
-<rect x="921.87" y="46" width="8.04" height="10" fill="#89e051"/>
-<rect x="929.91" y="46" width="5.43" height="10" fill="#336790"/>
-<rect x="935.34" y="46" width="4.66" height="10" fill="#DA3434"/>
+<rect x="20.00" y="46" width="626.74" height="10" fill="#3178c6"/>
+<rect x="646.74" y="46" width="171.01" height="10" fill="#f34b7d"/>
+<rect x="817.76" y="46" width="63.04" height="10" fill="#3572A5"/>
+<rect x="880.80" y="46" width="30.98" height="10" fill="#dea584"/>
+<rect x="911.78" y="46" width="10.12" height="10" fill="#f1e05a"/>
+<rect x="921.91" y="46" width="8.03" height="10" fill="#89e051"/>
+<rect x="929.93" y="46" width="5.42" height="10" fill="#336790"/>
+<rect x="935.35" y="46" width="4.65" height="10" fill="#DA3434"/>
 </g>
 <circle cx="25.00" cy="84.00" r="5" fill="#3178c6"/>
-<text x="38.00" y="88.00" fill="#9CA3AF" font-size="13">TypeScript 68.06%</text>
+<text x="38.00" y="88.00" fill="#9CA3AF" font-size="13">TypeScript 68.12%</text>
 <circle cx="255.00" cy="84.00" r="5" fill="#f34b7d"/>
-<text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 18.62%</text>
+<text x="268.00" y="88.00" fill="#9CA3AF" font-size="13">C++ 18.59%</text>
 <circle cx="485.00" cy="84.00" r="5" fill="#3572A5"/>
-<text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 6.87%</text>
+<text x="498.00" y="88.00" fill="#9CA3AF" font-size="13">Python 6.85%</text>
 <circle cx="715.00" cy="84.00" r="5" fill="#dea584"/>
 <text x="728.00" y="88.00" fill="#9CA3AF" font-size="13">Rust 3.37%</text>
 <circle cx="25.00" cy="110.00" r="5" fill="#f1e05a"/>
