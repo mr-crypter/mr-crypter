@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **omsaxena.137@gmail.com**
 
-- ⚡ Fun fact <!--FUN_FACT_START-->**If the tests pass on the first run, the tests are wrong**<!--FUN_FACT_END-->
+- ⚡ Fun fact <!--FUN_FACT_START-->**The fastest code is the code that never allocates**<!--FUN_FACT_END-->
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
